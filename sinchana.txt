@@ -1,2 +1,1 @@
-i am learning github collaboration.
-this is my first contribution
+this is github
